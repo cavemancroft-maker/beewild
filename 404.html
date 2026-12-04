@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found | Bee Wild</title>
+<meta name="description" content="Page not found.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700;800&family=Caveat:wght@700&display=swap">
+<link rel="preload" as="image" href="/img/hero-desktop.webp" media="(min-width:761px)">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F6F0E3;color:#2E3328;font-family:'Figtree','Segoe UI',sans-serif;font-size:17px;line-height:1.6}
+a{color:#3E5A32}a:hover{color:#2A3F22}
+img{max-width:100%;height:auto}
+:focus-visible{outline:3px solid #D9A23A;outline-offset:2px}
+h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,4.5vw,44px)}
+h3{font-size:24px}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.note{font-family:'Caveat',cursive;font-size:26px;font-weight:700;color:#8A5E14}
+.mute{color:#5B6152}
+.btn{display:inline-block;font:inherit;font-weight:800;font-size:18px;text-decoration:none;background:#3E5A32;color:#F6F0E3;border:2px solid #3E5A32;border-radius:999px;padding:13px 26px;cursor:pointer;min-height:48px;text-align:center}
+.btn:hover{background:#2A3F22;color:#F6F0E3}
+.btn--line{background:#F6F0E3;color:#3E5A32}
+.btn--line:hover{background:#E6EDD9;color:#2A3F22}
+.card{background:#FFFDF7;border:1px solid #D8CCB2;border-radius:18px;padding:18px}
+header{border-bottom:1px solid #D8CCB2}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.hero{background:url(/img/hero-desktop.webp) center right/cover;min-height:620px;display:flex;align-items:center}
+@media(max-width:760px){.hero{background-image:url(/img/hero-mobile.webp);background-position:center bottom;min-height:760px;align-items:flex-start}}
+.hero-box{max-width:560px;display:flex;flex-direction:column;gap:20px;background:rgba(246,240,227,.9);border-radius:18px;padding:32px;margin:56px 0 120px}
+.hero h1{font-size:clamp(40px,6vw,60px)}
+.comb{background:url(/img/honeycomb.webp);background-size:180px auto;border-top:1px solid #D8CCB2;border-bottom:1px solid #D8CCB2}
+.grid{display:grid;gap:24px}
+.steps{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.steps img{width:128px;height:128px;object-fit:contain}
+.picker{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.picker>div{flex:1 1 440px;min-width:0;background:#F6F0E3;border:1px solid #D8CCB2;border-radius:24px;padding:20px}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px}
+.quick button{font:inherit;text-align:center;border-radius:14px;padding:12px 8px;min-height:96px;cursor:pointer;border:2px solid #3E5A32;background:#FFFDF7;color:#2E3328}
+.quick button[aria-pressed=true]{background:#3E5A32;color:#F6F0E3}
+.quick b{display:block;font-family:'Young Serif',Georgia,serif;font-weight:400;font-size:24px}
+.quick span{display:block;font-size:14px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.stats div{border-radius:16px;padding:14px 16px}
+.stats small{display:block;font-size:13px;font-weight:700}
+.stats strong{font-family:'Young Serif',Georgia,serif;font-weight:400;font-size:28px}
+input[type=range]{accent-color:#3E5A32;width:100%;height:36px}
+.split{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.split>div{flex:1 1 440px;min-width:0}
+.framed{border-radius:18px;border:6px solid #FFFDF7;box-shadow:0 10px 28px rgba(46,51,40,.12);display:block;width:100%}
+.rewards{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.rewards .card{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.rewards img{width:88px}
+.big{font-family:'Young Serif',Georgia,serif;font-size:30px;color:#3E5A32}
+.homes{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.homes .card{display:flex;flex-direction:column;gap:4px}
+.founder{background:#E6EDD9;border-top:1px solid #D8CCB2;border-bottom:1px solid #D8CCB2}
+.plaque{position:relative;max-width:380px;margin:0 auto}
+.plaque span{position:absolute;top:31%;left:50%;transform:translate(-50%,-50%) rotate(-2deg);font-family:'Caveat',cursive;font-size:30px;font-weight:700;color:#4A3218;text-align:center;line-height:1}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.perks div{display:flex;gap:12px;align-items:center}
+.perks img{width:64px;flex:none}
+.join{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+.join>div{flex:1 1 400px;min-width:0;border-radius:22px;padding:28px;border:1px solid #D8CCB2}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#EDE4CF;border-radius:999px;padding:6px}
+.tabs button{font:inherit;font-weight:800;font-size:15px;border:none;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;background:transparent;color:#2E3328}
+.tabs button[aria-pressed=true]{background:#3E5A32;color:#F6F0E3}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:700}
+label.f input{font:inherit;font-weight:400;font-size:17px;padding:12px 14px;border:1.5px solid #C9BB98;border-radius:10px;background:#fff;color:#2E3328;min-height:48px}
+.tick{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45}
+.tick input{width:20px;height:20px;margin:2px 0 0;accent-color:#3E5A32;flex:none}
+.err{color:#9B2C1F;font-weight:700;font-size:15px}
+.small{font-size:14px;line-height:1.5}
+footer .bar{background:#3E5A32;color:#E6EDD9}
+footer .bar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:32px;padding-bottom:40px;font-size:15px}
+footer a{color:#E6EDD9}footer a:hover{color:#fff}
+section{padding:80px 0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="/"><img src="/img/logo.webp" alt="Bee Wild" width="72" height="72" style="display:block"></a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px"><span class="note" style="font-size:22px;color:#5B6152">in development…</span><a class="btn" href="#join" style="font-size:16px;padding:10px 20px;min-height:44px">Get updates</a></div>
+</div></header>
+<main><section><div class="wrap" style="max-width:760px;display:flex;flex-direction:column;gap:16px"><p class="note">lost in the long grass</p><h1 style="font-size:clamp(34px,5vw,48px)">This page hasn't grown yet.</h1><p class="mute">The page you were after doesn't exist. The meadow is still taking shape, though.</p><p><a class="btn" href="/">Back to Bee Wild</a></p></div></section></main>
+<footer>
+<div aria-hidden="true" style="padding-top:24px;text-align:center"><img src="/img/footer.webp" alt="" width="323" height="116" loading="lazy"></div>
+<div class="bar"><div class="wrap">
+<span><span style="font-family:'Young Serif',Georgia,serif;font-size:22px;color:#F6F0E3">Bee Wild</span> · Restore the wild, one square metre at a time.</span>
+<span style="display:flex;flex-wrap:wrap;gap:20px"><a href="/privacy">Privacy notice</a><a href="mailto:hello@beewildproject.co.uk">Contact</a></span>
+</div>
+<div class="wrap small" style="padding-bottom:28px;color:#D9E4CC">Sponsoring a patch pays for creating and caring for that area of meadow. It doesn't give you ownership of, or any rights over, the land, and it isn't an investment or a charitable donation.</div>
+</div>
+</footer>
+</body></html>
