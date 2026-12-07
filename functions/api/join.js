@@ -3,7 +3,8 @@ const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, header
 export async function onRequestPost({ request, env }) {
   let b;
   try { b = await request.json(); } catch { return json({ ok: false, error: "bad request" }, 400); }
-  if (b.hp) return json({ ok: true });
+  // Honeypot: never drop a sign-up because of it (browser autofill can fill hidden fields). Save it with a flag instead.
+  const hp = !!(b.hp && String(b.hp).trim());
   const fn = String(b.first_name || "").trim().slice(0, 60);
   const ln = String(b.last_name || "").trim().slice(0, 60);
   const em = String(b.email || "").trim().toLowerCase().slice(0, 200);
@@ -14,7 +15,7 @@ export async function onRequestPost({ request, env }) {
   const key = "signup:" + em;
   const prev = await env.SIGNUPS.get(key, "json");
   const now = new Date().toISOString();
-  const rec = { created: (prev && prev.created) || now, updated: now, first_name: fn, last_name: ln, email: em, mode, founder_m2: m2 || (prev && prev.founder_m2) || 0, consent: true, country: (request.cf && request.cf.country) || "" };
+  const rec = { created: (prev && prev.created) || now, updated: now, first_name: fn, last_name: ln, email: em, mode, founder_m2: m2 || (prev && prev.founder_m2) || 0, consent: true, hp_filled: hp, country: (request.cf && request.cf.country) || "" };
   await env.SIGNUPS.put(key, JSON.stringify(rec));
   return json({ ok: true });
 }
